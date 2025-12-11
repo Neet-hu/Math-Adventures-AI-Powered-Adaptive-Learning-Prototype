@@ -35,16 +35,7 @@ Includes:
 
 ---
 
-## 📁 Project Structure
 
-math-adventures-adaptive-learning/
-├─ README.md
-├─ requirements.txt
-└─ src/
-├─ main.py
-├─ puzzle_generator.py
-├─ tracker.py
-└─ adaptive_engine.py
 ## ▶️ How to Run
 
 ### 1. Navigate into the project folder:
@@ -59,3 +50,4 @@ Optional: Create virtual environment
 python -m venv venv
 venv\Scripts\activate  
 source venv/bin/activate
+
