@@ -1,0 +1,7 @@
+# core
+python-dateutil
+pandas
+
+
+# optional (for ML mode)
+scikit-learn
